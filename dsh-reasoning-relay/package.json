@@ -1,0 +1,17 @@
+{
+  "name": "dsh-reasoning-relay",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Loopback relay: forwards Anthropic reasoning effort and transparently observes OpenAI Responses effort with bounded correlation history.",
+  "type": "commonjs",
+  "engines": { "dsh": "^0.3.0-rc.4" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "relay.js", "rewrite.js", "routing.js", "cordis.patch.yml", "locale", "icon.svg", "README.md"],
+  "scripts": { "test": "node --test" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

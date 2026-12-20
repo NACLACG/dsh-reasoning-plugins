@@ -1,0 +1,28 @@
+{
+  "name": "dsh-auto-reasoning-effort",
+  "version": "0.3.0",
+  "description": "Choose reasoning effort for user and subagent tasks, audit real calls locally, and preflight or probe model routes before deployment.",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "engines": { "dsh": ">=0.3.0-rc.4" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./assets/icon.svg": "./icon.svg",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "policy.js", "audit.js", "client.js", "locale", "icon.svg", "cordis.patch.yml", "README.md"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-model-selection"]
+    }
+  }
+}

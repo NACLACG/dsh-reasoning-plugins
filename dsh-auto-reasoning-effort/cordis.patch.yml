@@ -1,0 +1,4 @@
+- insert:
+    - id: auto-reasoning-effort
+      name: dsh-auto-reasoning-effort
+      config: {}

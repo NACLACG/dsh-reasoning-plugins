@@ -1,0 +1,8 @@
+- insert:
+    - id: reasoning-relay
+      name: dsh-reasoning-relay
+      config:
+        port: 18765
+        # Replace with your own trusted HTTPS gateway base URL before enabling.
+        upstream: https://gateway.example
+        autoRoute: true

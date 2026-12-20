@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Automatic reasoning effort",
+    "description": "Choose a reasoning level supported by the current model based on your latest submitted message. Use the model menu to turn it off for this conversation or view its last choice. If model capabilities cannot be verified, the existing setting is left unchanged."
+  }
+}

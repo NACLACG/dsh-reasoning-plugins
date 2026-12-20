@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning effort relay",
+    "description": "Forwards Anthropic reasoning effort to compatible gateways and transparently observes OpenAI Responses effort without rewriting it. Loopback only; point the provider to the relay after enabling it."
+  }
+}
