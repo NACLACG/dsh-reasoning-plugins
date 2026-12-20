@@ -1,0 +1,4 @@
+- insert:
+    - id: context-compressor
+      name: dsh-context-compressor
+      config: {}

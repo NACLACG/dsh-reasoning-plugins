@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool output compression",
+    "description": "Compresses oversized tool outputs before they enter the conversation context: keeps the head and tail with an omission notice, and saves the full original as a spill artifact. A per-conversation switch lives in the model menu. Conversation-history summarization remains with DSH's built-in auto compaction and /compact."
+  }
+}
